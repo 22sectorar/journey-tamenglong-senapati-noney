@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gallery | Hill Districts</title>
-<meta name="description" content="Browse photos from Tamenglong, Senapati and Noney — landscapes, festivals, culture and wildlife.">
+<meta name="description" content="Browse photographs from JOURNEY — Through Manipur's Hidden Paradise: landscapes, festivals, peoples, wildlife and community partnership across Tamenglong, Senapati and Noney.">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -27,7 +27,7 @@
 </header>
 
 <section class="hero small">
-  <div class="hero-media" style="background-image:url('images/glimpses.jpg');"></div>
+  <div class="hero-media" role="img" aria-label="The festival from above" style="background-image:url('images/tam-orange-festival-above.jpg');"></div>
   <div class="hero-content">
     <span class="hero-eyebrow" style="color: aliceblue;">Photo Gallery</span>
     <h1>Glimpses of the Hills</h1>
@@ -37,49 +37,284 @@
 
 <section>
   <div class="wrap">
-    <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="tamenglong">Tamenglong</button>
-      <button class="filter-btn" data-filter="senapati">Senapati</button>
-      <button class="filter-btn" data-filter="noney">Noney</button>
-      <!-- <button class="filter-btn" data-filter="landscape">Landscapes</button>
-      <button class="filter-btn" data-filter="culture">Culture &amp; Festivals</button>
-      <button class="filter-btn" data-filter="wildlife">Wildlife &amp; Flora</button> -->
+    <div class="filter-bar" role="group" aria-label="Filter photographs">
+      <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" data-filter="tamenglong" aria-pressed="false">Tamenglong</button>
+      <button class="filter-btn" data-filter="senapati" aria-pressed="false">Senapati</button>
+      <button class="filter-btn" data-filter="noney" aria-pressed="false">Noney</button>
+      <button class="filter-btn" data-filter="partners" aria-pressed="false">Partners in Progress</button>
     </div>
+    <p style="font-family:var(--font-mono); font-size:.78rem; color:#5c6058;">267 photographs · select any photo to view it larger</p>
 
     <div class="gallery-grid">
 
-      <figure data-cat="tamenglong"><img src="images/tam-barak-waterfall.jpg" alt="Barak Waterfall" loading="lazy"><figcaption>Tamenglong — Barak Waterfall</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-tharon-cave.jpg" alt="Tharon Cave" loading="lazy"><figcaption>Tamenglong — Tharon Cave</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-buning-meadow.jpg" alt="Buning Meadows" loading="lazy"><figcaption>Tamenglong — Buning Meadows</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-zeilad-lake.jpg" alt="Zeilad Lake" loading="lazy"><figcaption>Tamenglong — Zeilad Lake</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-orange-orchard.jpg" alt="Orange orchards" loading="lazy"><figcaption>Tamenglong — Orange Orchards</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-bamgaijang.jpg" alt="Bamgaijang river beach" loading="lazy"><figcaption>Tamenglong — Bamgaijang Spot</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/alangta-waterfall.jpg" alt="Alangta Waterfall" loading="lazy"><figcaption>Tamenglong — Alangta Waterfall</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-natural-wonders-2.png" alt="Trekking in Tamenglong" loading="lazy"><figcaption>Tamenglong — Trekker's Paradise</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-craft-weaving.jpg" alt="Local weaving" loading="lazy"><figcaption>Tamenglong — Local Craft</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-church.jpg" alt="Emmanuel Baptist Church" loading="lazy"><figcaption>Tamenglong — Emmanuel Baptist Church</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-orange-festival.jpg" alt="Orange Festival" loading="lazy"><figcaption>Tamenglong — Orange Festival</figcaption></figure>
-      <figure data-cat="tamenglong"><img src="images/tam-heritage.jpg" alt="Heritage of Tamenglong" loading="lazy"><figcaption>Tamenglong — Ancestral Heritage</figcaption></figure>
-
-      <figure data-cat="senapati"><img src="images/sen-dzukou-valley.jpg" alt="Dzükou Valley" loading="lazy"><figcaption>Senapati — Dzükou Valley</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-yangkhullen-fortress.jpg" alt="Yangkhullen Fortress" loading="lazy"><figcaption>Senapati — Yangkhullen Fortress</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-watchtower.jpg" alt="Watch Tower" loading="lazy"><figcaption>Senapati — Watch Tower</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-thangal-statue.jpg" alt="Thangal Statue" loading="lazy"><figcaption>Senapati — Thangal Statue</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-trek.jpg" alt="Mount Iso trekking" loading="lazy"><figcaption>Senapati — Mount Iso Trail</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-cherryblossom.jpg" alt="Cherry blossoms" loading="lazy"><figcaption>Senapati — Mao Gate Blossoms</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-church.jpg" alt="Churches of Senapati" loading="lazy"><figcaption>Senapati — Land of Living Spirit</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-barak-festival.jpg" alt="Barak Festival" loading="lazy"><figcaption>Senapati — Barak Festival</figcaption></figure>
-      <figure data-cat="senapati"><img src="images/sen-accommodation.jpg" alt="Accommodation" loading="lazy"><figcaption>Senapati — Stay Options</figcaption></figure>
-
-      <figure data-cat="noney"><img src="images/non-khoupum-waterfall.jpg" alt="Khoupum Waterfall" loading="lazy"><figcaption>Noney — Khoupum Waterfall</figcaption></figure>
-      <figure data-cat="noney"><img src="images/non-khoupum-valley.jpg" alt="Khoupum Valley" loading="lazy"><figcaption>Noney — Khoupum Valley</figcaption></figure>
-      <figure data-cat="noney"><img src="images/non-khoupum-cave.jpeg" alt="Khoupum Cave" loading="lazy"><figcaption>Noney — Khoupum Cave</figcaption></figure>
-      <figure data-cat="noney"><img src="images/non-khoupum-dam.jpg" alt="Khoupum Dam" loading="lazy"><figcaption>Noney — Khoupum Dam</figcaption></figure>
-      <figure data-cat="noney"><img src="images/non-trek.jpeg" alt="Trekking in Noney" loading="lazy"><figcaption>Noney — Trekker's Bliss Zone</figcaption></figure>
-      <figure data-cat="noney"><img src="images/non-tribes.jpg" alt="Ethnic communities" loading="lazy"><figcaption>Noney — Ethnic Mosaic</figcaption></figure>
-      <figure data-cat="noney"><img src="images/non-history.jpg" alt="Development of Noney" loading="lazy"><figcaption>Noney — History in Motion</figcaption></figure>
-      <figure data-cat="noney"><img src="images/non-church.jpg" alt="Churches of Noney" loading="lazy"><figcaption>Noney — Soul of the Landscape</figcaption></figure>
+            <figure data-cat="tamenglong"><img src="images/tam-opener.jpg" alt="Tamenglong — Tamenglong — in the quiet of the hills" loading="lazy"><figcaption>Tamenglong — Tamenglong — in the quiet of the hills</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-opener.jpg" alt="Senapati — Senapati — where every turn reveals a new view" loading="lazy"><figcaption>Senapati — Senapati — where every turn reveals a new view</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-opener.jpg" alt="Noney — Noney — beyond the hills, beyond expectations" loading="lazy"><figcaption>Noney — Noney — beyond the hills, beyond expectations</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-banner.jpg" alt="Tamenglong — Tamenglong is not a place you pass through" loading="lazy"><figcaption>Tamenglong — Tamenglong is not a place you pass through</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-alangta-waterfall-cave.jpg" alt="Tamenglong — Alangta Waterfall" loading="lazy"><figcaption>Tamenglong — Alangta Waterfall</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-tharon-trail.jpg" alt="Tamenglong — Tharon" loading="lazy"><figcaption>Tamenglong — Tharon</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-getting-there.jpg" alt="Tamenglong — The road to Tamenglong" loading="lazy"><figcaption>Tamenglong — The road to Tamenglong</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-zeilad-lake.jpg" alt="Tamenglong — Zeilad Lake" loading="lazy"><figcaption>Tamenglong — Zeilad Lake</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-tharon-cave.jpg" alt="Tamenglong — Tharon Cave" loading="lazy"><figcaption>Tamenglong — Tharon Cave</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-buning-meadow.jpg" alt="Tamenglong — Buning Meadow" loading="lazy"><figcaption>Tamenglong — Buning Meadow</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-barak-waterfall.jpg" alt="Tamenglong — Barak Waterfall" loading="lazy"><figcaption>Tamenglong — Barak Waterfall</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-orchards.jpg" alt="Tamenglong — Orange Orchards, Marrylane" loading="lazy"><figcaption>Tamenglong — Orange Orchards, Marrylane</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-bamgaijang-beach.jpg" alt="Tamenglong — Bamgaijang Beach" loading="lazy"><figcaption>Tamenglong — Bamgaijang Beach</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-alangta-waterfall.jpg" alt="Tamenglong — Alangta Waterfall" loading="lazy"><figcaption>Tamenglong — Alangta Waterfall</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-jungles.jpg" alt="Tamenglong — Trek through thick jungles" loading="lazy"><figcaption>Tamenglong — Trek through thick jungles</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-waterfall-view-dailong.jpg" alt="Tamenglong — Waterfall view from Dailong" loading="lazy"><figcaption>Tamenglong — Waterfall view from Dailong</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-waterfall-near-dailong.jpg" alt="Tamenglong — Waterfall near Dailong" loading="lazy"><figcaption>Tamenglong — Waterfall near Dailong</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-trekking-together.jpg" alt="Tamenglong — Trekking together" loading="lazy"><figcaption>Tamenglong — Trekking together</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-log-bridges.jpg" alt="Tamenglong — Log bridges" loading="lazy"><figcaption>Tamenglong — Log bridges</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-dailong-raenggan.jpg" alt="Tamenglong — Dailong Raenggan" loading="lazy"><figcaption>Tamenglong — Dailong Raenggan</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-jungle-trail.jpg" alt="Tamenglong — Jungle trail" loading="lazy"><figcaption>Tamenglong — Jungle trail</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-trek-paddy-fields.jpg" alt="Tamenglong — Paddy fields" loading="lazy"><figcaption>Tamenglong — Paddy fields</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-food-singju.jpg" alt="Tamenglong — Flavours of the hills" loading="lazy"><figcaption>Tamenglong — Flavours of the hills</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-food-bamboo-shoot-fry.jpg" alt="Tamenglong — Bamboo Shoot Fry" loading="lazy"><figcaption>Tamenglong — Bamboo Shoot Fry</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-food-chakhao-kheer.jpg" alt="Tamenglong — Chak-hao Kheer" loading="lazy"><figcaption>Tamenglong — Chak-hao Kheer</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-food-vegetable-thukpa.jpg" alt="Tamenglong — Vegetable Thukpa" loading="lazy"><figcaption>Tamenglong — Vegetable Thukpa</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-food-local-specialities.jpg" alt="Tamenglong — Local specialities" loading="lazy"><figcaption>Tamenglong — Local specialities</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-craft-pineapple.jpg" alt="Tamenglong — Pineapple" loading="lazy"><figcaption>Tamenglong — Pineapple</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-craft-handloom-weaving.jpg" alt="Tamenglong — Handloom weaving" loading="lazy"><figcaption>Tamenglong — Handloom weaving</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-craft-woven-baskets.jpg" alt="Tamenglong — Woven baskets" loading="lazy"><figcaption>Tamenglong — Woven baskets</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-flora-cherry-blossom.jpg" alt="Tamenglong — Cherry blossom" loading="lazy"><figcaption>Tamenglong — Cherry blossom</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-flora-wild-raspberry.jpg" alt="Tamenglong — Wild raspberry" loading="lazy"><figcaption>Tamenglong — Wild raspberry</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-flora-petunia.jpg" alt="Tamenglong — Petunia" loading="lazy"><figcaption>Tamenglong — Petunia</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-flora-cosmos.jpg" alt="Tamenglong — Cosmos" loading="lazy"><figcaption>Tamenglong — Cosmos</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fauna-rufous-necked-hornbill.jpg" alt="Tamenglong — Rufous-necked hornbill" loading="lazy"><figcaption>Tamenglong — Rufous-necked hornbill</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fauna-hoolock-gibbon.jpg" alt="Tamenglong — Hoolock gibbon" loading="lazy"><figcaption>Tamenglong — Hoolock gibbon</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fauna-wild-boar.jpg" alt="Tamenglong — Wild boar" loading="lazy"><figcaption>Tamenglong — Wild boar</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fauna-pangolin.jpg" alt="Tamenglong — Pangolin" loading="lazy"><figcaption>Tamenglong — Pangolin</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fauna-barking-deer.jpg" alt="Tamenglong — Barking deer" loading="lazy"><figcaption>Tamenglong — Barking deer</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-amur-falcon.jpg" alt="Tamenglong — Amur falcon" loading="lazy"><figcaption>Tamenglong — Amur falcon</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-living-heritage.jpg" alt="Tamenglong — A living heritage — the Zeliangrong peoples and the kindred Inpui" loading="lazy"><figcaption>Tamenglong — A living heritage — the Zeliangrong peoples and the kindred Inpui</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-tribe-rongmei.jpg" alt="Tamenglong — Rongmei" loading="lazy"><figcaption>Tamenglong — Rongmei</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-tribe-liangmai.jpg" alt="Tamenglong — Liangmai" loading="lazy"><figcaption>Tamenglong — Liangmai</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-tribe-inpui.jpg" alt="Tamenglong — Inpui" loading="lazy"><figcaption>Tamenglong — Inpui</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-tribe-zeme.jpg" alt="Tamenglong — Zeme" loading="lazy"><figcaption>Tamenglong — Zeme</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-tamenglong-1937.jpg" alt="Tamenglong — Tamenglong in 1937" loading="lazy"><figcaption>Tamenglong — Tamenglong in 1937</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-alexa-jeffery.jpg" alt="Tamenglong — Alexa and Mr Jeffery with Kabui women" loading="lazy"><figcaption>Tamenglong — Alexa and Mr Jeffery with Kabui women</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-indira-gandhi-rani-gaidinliu.jpg" alt="Tamenglong — Indira Gandhi with Rani Gaidinliu" loading="lazy"><figcaption>Tamenglong — Indira Gandhi with Rani Gaidinliu</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-barak-waterfall-1937.jpg" alt="Tamenglong — Barak Waterfall, 1937" loading="lazy"><figcaption>Tamenglong — Barak Waterfall, 1937</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-assam-rifles-outpost-1937.jpg" alt="Tamenglong — Assam Rifles outpost, 1937" loading="lazy"><figcaption>Tamenglong — Assam Rifles outpost, 1937</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-porters.jpg" alt="Tamenglong — Porters" loading="lazy"><figcaption>Tamenglong — Porters</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-kabui-naga-boys.jpg" alt="Tamenglong — Kabui Naga boys" loading="lazy"><figcaption>Tamenglong — Kabui Naga boys</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-winding-cotton.jpg" alt="Tamenglong — Winding cotton" loading="lazy"><figcaption>Tamenglong — Winding cotton</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-bamboo-raft-barak.jpg" alt="Tamenglong — Bamboo raft on the Barak" loading="lazy"><figcaption>Tamenglong — Bamboo raft on the Barak</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-hist-barak-bridge-shore.jpg" alt="Tamenglong — Barak bridge shore" loading="lazy"><figcaption>Tamenglong — Barak bridge shore</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-life-traditional-home.jpg" alt="Tamenglong — A traditional home" loading="lazy"><figcaption>Tamenglong — A traditional home</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-life-mother-and-child.jpg" alt="Tamenglong — Mother and child" loading="lazy"><figcaption>Tamenglong — Mother and child</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-life-little-patriot.jpg" alt="Tamenglong — Little patriot" loading="lazy"><figcaption>Tamenglong — Little patriot</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-life-local-market.jpg" alt="Tamenglong — A local market" loading="lazy"><figcaption>Tamenglong — A local market</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-emmanuel-baptist-church.jpg" alt="Tamenglong — Emmanuel Baptist Church" loading="lazy"><figcaption>Tamenglong — Emmanuel Baptist Church</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-church-old-tamenglong-baptist.jpg" alt="Tamenglong — Old Tamenglong Baptist Church" loading="lazy"><figcaption>Tamenglong — Old Tamenglong Baptist Church</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-church-khangchiuluan-baptist.jpg" alt="Tamenglong — Khangchiuluan Baptist Church" loading="lazy"><figcaption>Tamenglong — Khangchiuluan Baptist Church</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-church-sonram-baptist.jpg" alt="Tamenglong — Sonram Baptist Church" loading="lazy"><figcaption>Tamenglong — Sonram Baptist Church</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fest-lui-ngai-ni.jpg" alt="Tamenglong — Lui-Ngai-Ni" loading="lazy"><figcaption>Tamenglong — Lui-Ngai-Ni</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fest-gaan-ngai.jpg" alt="Tamenglong — Gaan-Ngai" loading="lazy"><figcaption>Tamenglong — Gaan-Ngai</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fest-chaga-ngee.jpg" alt="Tamenglong — Chaga Ngee" loading="lazy"><figcaption>Tamenglong — Chaga Ngee</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-fest-christmas.jpg" alt="Tamenglong — Christmas" loading="lazy"><figcaption>Tamenglong — Christmas</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-festival-artisan-stall.jpg" alt="Tamenglong — Local artisan stall, Orange Festival" loading="lazy"><figcaption>Tamenglong — Local artisan stall, Orange Festival</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-orchard-ripe.jpg" alt="Tamenglong — Orchard with ripe oranges" loading="lazy"><figcaption>Tamenglong — Orchard with ripe oranges</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-market.jpg" alt="Tamenglong — Fresh oranges at the market" loading="lazy"><figcaption>Tamenglong — Fresh oranges at the market</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-queen-pageant.jpg" alt="Tamenglong — Orange Queen pageant" loading="lazy"><figcaption>Tamenglong — Orange Queen pageant</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-festival-above.jpg" alt="Tamenglong — The festival from above" loading="lazy"><figcaption>Tamenglong — The festival from above</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-tug-of-war.jpg" alt="Tamenglong — Tug-of-war" loading="lazy"><figcaption>Tamenglong — Tug-of-war</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-indigenous-wrestling.jpg" alt="Tamenglong — Indigenous wrestling" loading="lazy"><figcaption>Tamenglong — Indigenous wrestling</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-art-literature-fest.jpg" alt="Tamenglong — Art &amp; Literature Fest" loading="lazy"><figcaption>Tamenglong — Art &amp; Literature Fest</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-orange-rock-music-show.jpg" alt="Tamenglong — Rock music show" loading="lazy"><figcaption>Tamenglong — Rock music show</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-stay-assam-rifles-mess.jpg" alt="Tamenglong — Assam Rifles Mess" loading="lazy"><figcaption>Tamenglong — Assam Rifles Mess</figcaption></figure>
+      <figure data-cat="tamenglong"><img src="images/tam-stay-fishermans-paradise.jpg" alt="Tamenglong — Fisherman&#x27;s Paradise, near Buning Meadow, Piulong village" loading="lazy"><figcaption>Tamenglong — Fisherman&#x27;s Paradise, near Buning Meadow, Piulong village</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-banner.jpg" alt="Senapati — Senapati is not measured by miles" loading="lazy"><figcaption>Senapati — Senapati is not measured by miles</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-payio-khrasi.jpg" alt="Senapati — Payio Khrasi" loading="lazy"><figcaption>Senapati — Payio Khrasi</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-yangkhullen.jpg" alt="Senapati — Yangkhullen" loading="lazy"><figcaption>Senapati — Yangkhullen</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-dzukou-valley.jpg" alt="Senapati — Dzükou Valley" loading="lazy"><figcaption>Senapati — Dzükou Valley</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-yangkhullen-fortress.jpg" alt="Senapati — Yangkhullen Fortress" loading="lazy"><figcaption>Senapati — Yangkhullen Fortress</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-watch-tower.jpg" alt="Senapati — Watch Tower" loading="lazy"><figcaption>Senapati — Watch Tower</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-thangal-statue.jpg" alt="Senapati — Thangal Statue" loading="lazy"><figcaption>Senapati — Thangal Statue</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-willong-khullen.jpg" alt="Senapati — The standing stones of Willong Khullen" loading="lazy"><figcaption>Senapati — The standing stones of Willong Khullen</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-willong-khullen-1980.jpg" alt="Senapati — Willong Khullen, 1980 — the monoliths in an archival photograph" loading="lazy"><figcaption>Senapati — Willong Khullen, 1980 — the monoliths in an archival photograph</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-willong-monoliths-scale.jpg" alt="Senapati — Among the monoliths: a sense of scale" loading="lazy"><figcaption>Senapati — Among the monoliths: a sense of scale</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-namai-zo.jpg" alt="Senapati — Namai Zo Eco Tourist Park" loading="lazy"><figcaption>Senapati — Namai Zo Eco Tourist Park</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-oinam-village.jpg" alt="Senapati — Oinam Village" loading="lazy"><figcaption>Senapati — Oinam Village</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-liyai-khullen.jpg" alt="Senapati — Liyai Khullen" loading="lazy"><figcaption>Senapati — Liyai Khullen</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-barak-river.jpg" alt="Senapati — Barak River" loading="lazy"><figcaption>Senapati — Barak River</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-asufii-football-academy.jpg" alt="Senapati — Asufii Football Academy" loading="lazy"><figcaption>Senapati — Asufii Football Academy</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-feeds-institutions.jpg" alt="Senapati — FEEDS Group of Institutions" loading="lazy"><figcaption>Senapati — FEEDS Group of Institutions</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-makhel-village.jpg" alt="Senapati — Makhel Village" loading="lazy"><figcaption>Senapati — Makhel Village</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-trail-willong-khullen.jpg" alt="Senapati — Willong Khullen" loading="lazy"><figcaption>Senapati — Willong Khullen</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-trail-mount-iso.jpg" alt="Senapati — Mount Iso" loading="lazy"><figcaption>Senapati — Mount Iso</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-trail-log-bridges.jpg" alt="Senapati — Wooden log bridges" loading="lazy"><figcaption>Senapati — Wooden log bridges</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-trail-willong-view.jpg" alt="Senapati — Willong Khullen" loading="lazy"><figcaption>Senapati — Willong Khullen</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-food-eromba.jpg" alt="Senapati — Eromba" loading="lazy"><figcaption>Senapati — Eromba</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-food-singju.jpg" alt="Senapati — Singju" loading="lazy"><figcaption>Senapati — Singju</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-food-kangshoi.jpg" alt="Senapati — Kangshoi" loading="lazy"><figcaption>Senapati — Kangshoi</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-food-chakhao.jpg" alt="Senapati — Chak-hao (black rice)" loading="lazy"><figcaption>Senapati — Chak-hao (black rice)</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-flora-dzukou-lily.jpg" alt="Senapati — Dzükou lily" loading="lazy"><figcaption>Senapati — Dzükou lily</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-flora-cherry-blossom.jpg" alt="Senapati — Cherry blossom" loading="lazy"><figcaption>Senapati — Cherry blossom</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-flora-cosmos.jpg" alt="Senapati — Cosmos" loading="lazy"><figcaption>Senapati — Cosmos</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-wreathed-hornbill.jpg" alt="Senapati — Wreathed hornbill" loading="lazy"><figcaption>Senapati — Wreathed hornbill</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-amur-falcons.jpg" alt="Senapati — Amur falcons" loading="lazy"><figcaption>Senapati — Amur falcons</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-asiatic-black-bear.jpg" alt="Senapati — Asiatic black bear" loading="lazy"><figcaption>Senapati — Asiatic black bear</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-wild-boar.jpg" alt="Senapati — Wild boar" loading="lazy"><figcaption>Senapati — Wild boar</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-monitor-lizard.jpg" alt="Senapati — Monitor lizard" loading="lazy"><figcaption>Senapati — Monitor lizard</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-naga-wren-babbler.jpg" alt="Senapati — Naga wren babbler" loading="lazy"><figcaption>Senapati — Naga wren babbler</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-green-pit-viper.jpg" alt="Senapati — Green pit viper" loading="lazy"><figcaption>Senapati — Green pit viper</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-jerdons-tree-frog.jpg" alt="Senapati — Jerdon&#x27;s tree frog" loading="lazy"><figcaption>Senapati — Jerdon&#x27;s tree frog</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fauna-oriental-magpie-robin.jpg" alt="Senapati — Oriental magpie robin" loading="lazy"><figcaption>Senapati — Oriental magpie robin</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-spirit-of-senapati.jpg" alt="Senapati — The Spirit of Senapati" loading="lazy"><figcaption>Senapati — The Spirit of Senapati</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-attire-1.jpg" alt="Senapati — Traditional attire of Senapati&#x27;s communities" loading="lazy"><figcaption>Senapati — Traditional attire of Senapati&#x27;s communities</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-attire-2.jpg" alt="Senapati — Traditional attire of Senapati&#x27;s communities" loading="lazy"><figcaption>Senapati — Traditional attire of Senapati&#x27;s communities</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-attire-3.jpg" alt="Senapati — Traditional attire of Senapati&#x27;s communities" loading="lazy"><figcaption>Senapati — Traditional attire of Senapati&#x27;s communities</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-attire-4.jpg" alt="Senapati — Traditional attire of Senapati&#x27;s communities" loading="lazy"><figcaption>Senapati — Traditional attire of Senapati&#x27;s communities</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-attire-5.jpg" alt="Senapati — Traditional attire of Senapati&#x27;s communities" loading="lazy"><figcaption>Senapati — Traditional attire of Senapati&#x27;s communities</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-people-mao.jpg" alt="Senapati — Mao" loading="lazy"><figcaption>Senapati — Mao</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-people-maram.jpg" alt="Senapati — Maram" loading="lazy"><figcaption>Senapati — Maram</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-people-thangal.jpg" alt="Senapati — Thangal" loading="lazy"><figcaption>Senapati — Thangal</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-people-poumai.jpg" alt="Senapati — Poumai" loading="lazy"><figcaption>Senapati — Poumai</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-people-zeliangrong.jpg" alt="Senapati — Zeliangrong" loading="lazy"><figcaption>Senapati — Zeliangrong</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-hist-rolling-hills.jpg" alt="Senapati — Senapati&#x27;s rolling hills" loading="lazy"><figcaption>Senapati — Senapati&#x27;s rolling hills</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-hist-fields-beneath-hills.jpg" alt="Senapati — Fields beneath the hills" loading="lazy"><figcaption>Senapati — Fields beneath the hills</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-hist-settlements-1990.jpg" alt="Senapati — Settlements, 1990" loading="lazy"><figcaption>Senapati — Settlements, 1990</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-hist-senapati-1995.jpg" alt="Senapati — Senapati, 1995" loading="lazy"><figcaption>Senapati — Senapati, 1995</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-hist-football-ground-1992.jpg" alt="Senapati — Senapati Football Ground, 1992" loading="lazy"><figcaption>Senapati — Senapati Football Ground, 1992</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-life-rice-planting.jpg" alt="Senapati — Rice planting" loading="lazy"><figcaption>Senapati — Rice planting</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-life-senapati-town.jpg" alt="Senapati — Senapati town" loading="lazy"><figcaption>Senapati — Senapati town</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-life-village-in-hills.jpg" alt="Senapati — A village in the hills" loading="lazy"><figcaption>Senapati — A village in the hills</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-church-lower-koide-baptist.jpg" alt="Senapati — Lower Koide Baptist Church" loading="lazy"><figcaption>Senapati — Lower Koide Baptist Church</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-church-christ-the-king.jpg" alt="Senapati — Christ the King Church" loading="lazy"><figcaption>Senapati — Christ the King Church</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-church-mao-baptist.jpg" alt="Senapati — Mao Baptist Church" loading="lazy"><figcaption>Senapati — Mao Baptist Church</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-church-holy-cross.jpg" alt="Senapati — Holy Cross Church" loading="lazy"><figcaption>Senapati — Holy Cross Church</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fest-lui-ngai-ni.jpg" alt="Senapati — Lui-Ngai-Ni Festival" loading="lazy"><figcaption>Senapati — Lui-Ngai-Ni Festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fest-thounii.jpg" alt="Senapati — Thounii Festival" loading="lazy"><figcaption>Senapati — Thounii Festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fest-cosmos.jpg" alt="Senapati — Cosmos Festival" loading="lazy"><figcaption>Senapati — Cosmos Festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fest-kanghi.jpg" alt="Senapati — Kanghi Festival" loading="lazy"><figcaption>Senapati — Kanghi Festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fest-laonii.jpg" alt="Senapati — Laonii Festival" loading="lazy"><figcaption>Senapati — Laonii Festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fest-chiithuni.jpg" alt="Senapati — Chiithuni Festival" loading="lazy"><figcaption>Senapati — Chiithuni Festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-fest-barak.jpg" alt="Senapati — Barak Festival" loading="lazy"><figcaption>Senapati — Barak Festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-barak-festival.jpg" alt="Senapati — Barak Festival — where heritage meets the river" loading="lazy"><figcaption>Senapati — Barak Festival — where heritage meets the river</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-barak-welcoming-guests.jpg" alt="Senapati — Welcoming guests at the festival" loading="lazy"><figcaption>Senapati — Welcoming guests at the festival</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-stay-native-stories.jpg" alt="Senapati — Native Stories" loading="lazy"><figcaption>Senapati — Native Stories</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-stay-assam-rifles-guest-room.jpg" alt="Senapati — Assam Rifles Guest Room" loading="lazy"><figcaption>Senapati — Assam Rifles Guest Room</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-stay-sacan-residensia.jpg" alt="Senapati — Sacan Residensia Lodge" loading="lazy"><figcaption>Senapati — Sacan Residensia Lodge</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-stay-3d-hotel.jpg" alt="Senapati — 3D Hotel" loading="lazy"><figcaption>Senapati — 3D Hotel</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-stay-naga-hut.jpg" alt="Senapati — Naga Hut" loading="lazy"><figcaption>Senapati — Naga Hut</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-stay-dzukou-retreat.jpg" alt="Senapati — Dzukou Retreat" loading="lazy"><figcaption>Senapati — Dzukou Retreat</figcaption></figure>
+      <figure data-cat="senapati"><img src="images/sen-three-days.jpg" alt="Senapati — Dzükou Valley" loading="lazy"><figcaption>Senapati — Dzükou Valley</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-banner.jpg" alt="Noney — Noney is not a place that demands attention" loading="lazy"><figcaption>Noney — Noney is not a place that demands attention</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-khoupum-waterfall-falls.jpg" alt="Noney — Khoupum Waterfall" loading="lazy"><figcaption>Noney — Khoupum Waterfall</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-khoupum-cave-rock.jpg" alt="Noney — Khoupum Cave" loading="lazy"><figcaption>Noney — Khoupum Cave</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-getting-there.jpg" alt="Noney — The road to Noney" loading="lazy"><figcaption>Noney — The road to Noney</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-khoupum-valley.jpg" alt="Noney — Khoupum Valley" loading="lazy"><figcaption>Noney — Khoupum Valley</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-khoupum-dam.jpg" alt="Noney — Khoupum Dam" loading="lazy"><figcaption>Noney — Khoupum Dam</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-khoupum-waterfall.jpg" alt="Noney — Khoupum Waterfall" loading="lazy"><figcaption>Noney — Khoupum Waterfall</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-khoupum-cave.jpg" alt="Noney — Khoupum Cave" loading="lazy"><figcaption>Noney — Khoupum Cave</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-trails.jpg" alt="Noney — Trails of Noney" loading="lazy"><figcaption>Noney — Trails of Noney</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-trail-paddy-valley.jpg" alt="Noney — Trails of Noney" loading="lazy"><figcaption>Noney — Trails of Noney</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-trail-river.jpg" alt="Noney — Trails of Noney" loading="lazy"><figcaption>Noney — Trails of Noney</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-trail-ridge.jpg" alt="Noney — Trails of Noney" loading="lazy"><figcaption>Noney — Trails of Noney</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-food-1.jpg" alt="Noney — Heritage on a plate" loading="lazy"><figcaption>Noney — Heritage on a plate</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-food-2.jpg" alt="Noney — Heritage on a plate" loading="lazy"><figcaption>Noney — Heritage on a plate</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-food-smoked-pork.jpg" alt="Noney — Smoked pork" loading="lazy"><figcaption>Noney — Smoked pork</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-flora-poinsettia.jpg" alt="Noney — Poinsettia" loading="lazy"><figcaption>Noney — Poinsettia</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-flora-cypress-vine.jpg" alt="Noney — Cypress vine" loading="lazy"><figcaption>Noney — Cypress vine</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-flora-dendrobium-orchid.jpg" alt="Noney — Dendrobium orchid" loading="lazy"><figcaption>Noney — Dendrobium orchid</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-flora-vanda-orchid.jpg" alt="Noney — Vanda orchid" loading="lazy"><figcaption>Noney — Vanda orchid</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fauna-ruddy-breasted-crake.jpg" alt="Noney — Ruddy-breasted crake" loading="lazy"><figcaption>Noney — Ruddy-breasted crake</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fauna-green-vine-snake.jpg" alt="Noney — Green vine snake" loading="lazy"><figcaption>Noney — Green vine snake</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fauna-orange-oakleaf-butterfly.jpg" alt="Noney — Orange oakleaf butterfly" loading="lazy"><figcaption>Noney — Orange oakleaf butterfly</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fauna-pangolin.jpg" alt="Noney — Pangolin" loading="lazy"><figcaption>Noney — Pangolin</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fauna-ducks.jpg" alt="Noney — Ducks" loading="lazy"><figcaption>Noney — Ducks</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-ethnic-mosaic.jpg" alt="Noney — Ethnic Mosaic" loading="lazy"><figcaption>Noney — Ethnic Mosaic</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-people-rongmei.jpg" alt="Noney — Rongmei" loading="lazy"><figcaption>Noney — Rongmei</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-people-inpui.jpg" alt="Noney — Inpui" loading="lazy"><figcaption>Noney — Inpui</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-people-kuki.jpg" alt="Noney — Kuki" loading="lazy"><figcaption>Noney — Kuki</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-people-chiru.jpg" alt="Noney — Chiru" loading="lazy"><figcaption>Noney — Chiru</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-people-kabui.jpg" alt="Noney — Kabui" loading="lazy"><figcaption>Noney — Kabui</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-people-kharam.jpg" alt="Noney — Kharam" loading="lazy"><figcaption>Noney — Kharam</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-cultural-heritage.jpg" alt="Noney — Noney&#x27;s vibrant cultural heritage" loading="lazy"><figcaption>Noney — Noney&#x27;s vibrant cultural heritage</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-khoupum-waterfall-1952.jpg" alt="Noney — Khoupum Waterfall, 1952" loading="lazy"><figcaption>Noney — Khoupum Waterfall, 1952</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-waterfall-1979.jpg" alt="Noney — Waterfall, 1979" loading="lazy"><figcaption>Noney — Waterfall, 1979</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-khoupum-dam-1980.jpg" alt="Noney — Khoupum Dam, 1980" loading="lazy"><figcaption>Noney — Khoupum Dam, 1980</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-noney-market-1975.jpg" alt="Noney — Noney Market, 1975" loading="lazy"><figcaption>Noney — Noney Market, 1975</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-old-village-house.jpg" alt="Noney — Old village house" loading="lazy"><figcaption>Noney — Old village house</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-community-life.jpg" alt="Noney — Community life" loading="lazy"><figcaption>Noney — Community life</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-celebrating-heritage.jpg" alt="Noney — Celebrating heritage" loading="lazy"><figcaption>Noney — Celebrating heritage</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-landscape.jpg" alt="Noney — Landscape of Noney" loading="lazy"><figcaption>Noney — Landscape of Noney</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-hist-paddy-fields.jpg" alt="Noney — Paddy fields" loading="lazy"><figcaption>Noney — Paddy fields</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-jiribam-imphal-railway.jpg" alt="Noney — Jiribam–Imphal railway" loading="lazy"><figcaption>Noney — Jiribam–Imphal railway</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-noney-today.jpg" alt="Noney — Noney today" loading="lazy"><figcaption>Noney — Noney today</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-life-fields.jpg" alt="Noney — Life in the hills" loading="lazy"><figcaption>Noney — Life in the hills</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-life-harvest.jpg" alt="Noney — Life in the hills" loading="lazy"><figcaption>Noney — Life in the hills</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fest-chakan-gaan-ngai.jpg" alt="Noney — Chakan Gaan-Ngai" loading="lazy"><figcaption>Noney — Chakan Gaan-Ngai</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fest-karing-ngei.jpg" alt="Noney — Karing-Ngei" loading="lazy"><figcaption>Noney — Karing-Ngei</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-fest-lui-ngai-ni.jpg" alt="Noney — Lui-Ngai-Ni" loading="lazy"><figcaption>Noney — Lui-Ngai-Ni</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-church-khumji-baptist.jpg" alt="Noney — Khumji Baptist Church" loading="lazy"><figcaption>Noney — Khumji Baptist Church</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-church-longmai-2-baptist.jpg" alt="Noney — Longmai 2 Baptist" loading="lazy"><figcaption>Noney — Longmai 2 Baptist</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-church-satudai-baptist.jpg" alt="Noney — Satudai Baptist" loading="lazy"><figcaption>Noney — Satudai Baptist</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-church-satudai-catholic.jpg" alt="Noney — Satudai Catholic Church" loading="lazy"><figcaption>Noney — Satudai Catholic Church</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-church-longmai-3-baptist.jpg" alt="Noney — Longmai 3 Baptist Church" loading="lazy"><figcaption>Noney — Longmai 3 Baptist Church</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-church-nungba-baptist.jpg" alt="Noney — Nungba Baptist Church" loading="lazy"><figcaption>Noney — Nungba Baptist Church</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-stay-assam-rifles-guest-room.jpg" alt="Noney — Assam Rifles Guest Room" loading="lazy"><figcaption>Noney — Assam Rifles Guest Room</figcaption></figure>
+      <figure data-cat="noney"><img src="images/non-three-days.jpg" alt="Noney — Khoupum Valley" loading="lazy"><figcaption>Noney — Khoupum Valley</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-running-together.jpg" alt="Partners in Progress — Running together, rain or shine" loading="lazy"><figcaption>Partners in Progress — Running together, rain or shine</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-gentle-check-up.jpg" alt="Partners in Progress — A gentle check-up" loading="lazy"><figcaption>Partners in Progress — A gentle check-up</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-bond-of-trust.jpg" alt="Partners in Progress — A bond of trust" loading="lazy"><figcaption>Partners in Progress — A bond of trust</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-roadside-friends.jpg" alt="Partners in Progress — Roadside friends" loading="lazy"><figcaption>Partners in Progress — Roadside friends</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-dgar-welcome.jpg" alt="Partners in Progress — DGAR welcome" loading="lazy"><figcaption>Partners in Progress — DGAR welcome</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-traditional-spear.jpg" alt="Partners in Progress — Presented with a traditional spear" loading="lazy"><figcaption>Partners in Progress — Presented with a traditional spear</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-village-representatives.jpg" alt="Partners in Progress — Meeting village representatives" loading="lazy"><figcaption>Partners in Progress — Meeting village representatives</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-log-drum.jpg" alt="Partners in Progress — Sounding the log drum" loading="lazy"><figcaption>Partners in Progress — Sounding the log drum</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-igar-willong-khullen.jpg" alt="Partners in Progress — IGAR Assam Rifles at Willong Khullen" loading="lazy"><figcaption>Partners in Progress — IGAR Assam Rifles at Willong Khullen</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-traditional-welcome.jpg" alt="Partners in Progress — A traditional welcome" loading="lazy"><figcaption>Partners in Progress — A traditional welcome</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-village-elder.jpg" alt="Partners in Progress — Time with a village elder" loading="lazy"><figcaption>Partners in Progress — Time with a village elder</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-orange-festival-governor.jpg" alt="Partners in Progress — Orange Festival, Tamenglong — Governor of Manipur&#x27;s visit" loading="lazy"><figcaption>Partners in Progress — Orange Festival, Tamenglong — Governor of Manipur&#x27;s visit</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-among-the-orchards-igar.jpg" alt="Partners in Progress — Among the orchards — IGAR" loading="lazy"><figcaption>Partners in Progress — Among the orchards — IGAR</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-opening-ceremony-governor.jpg" alt="Partners in Progress — Opening ceremony — Governor of Manipur" loading="lazy"><figcaption>Partners in Progress — Opening ceremony — Governor of Manipur</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-festival-guests-dgar.jpg" alt="Partners in Progress — Festival guests — DGAR" loading="lazy"><figcaption>Partners in Progress — Festival guests — DGAR</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-barak-festival.jpg" alt="Partners in Progress — Barak Festival, Senapati" loading="lazy"><figcaption>Partners in Progress — Barak Festival, Senapati</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-recognising-talent.jpg" alt="Partners in Progress — Recognising talent" loading="lazy"><figcaption>Partners in Progress — Recognising talent</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-festival-honours.jpg" alt="Partners in Progress — Festival honours" loading="lazy"><figcaption>Partners in Progress — Festival honours</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-cosmos-festival.jpg" alt="Partners in Progress — Cosmos Festival, Naamai Zho valley" loading="lazy"><figcaption>Partners in Progress — Cosmos Festival, Naamai Zho valley</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-among-the-cosmos.jpg" alt="Partners in Progress — Among the cosmos" loading="lazy"><figcaption>Partners in Progress — Among the cosmos</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-indigenous-library.jpg" alt="Partners in Progress — Indigenous Library and Resource Centre, Tamenglong" loading="lazy"><figcaption>Partners in Progress — Indigenous Library and Resource Centre, Tamenglong</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-drone-training.jpg" alt="Partners in Progress — Drone training" loading="lazy"><figcaption>Partners in Progress — Drone training</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-career-guidance.jpg" alt="Partners in Progress — Career guidance coaching" loading="lazy"><figcaption>Partners in Progress — Career guidance coaching</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-ncc-cadets.jpg" alt="Partners in Progress — Interaction with NCC cadets" loading="lazy"><figcaption>Partners in Progress — Interaction with NCC cadets</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-essay-competition.jpg" alt="Partners in Progress — Essay competition" loading="lazy"><figcaption>Partners in Progress — Essay competition</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-educational-tour.jpg" alt="Partners in Progress — Educational tour" loading="lazy"><figcaption>Partners in Progress — Educational tour</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-robert-cup.jpg" alt="Partners in Progress — Robert Cup" loading="lazy"><figcaption>Partners in Progress — Robert Cup</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-on-the-ball.jpg" alt="Partners in Progress — On the ball" loading="lazy"><figcaption>Partners in Progress — On the ball</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-prize-presentation.jpg" alt="Partners in Progress — Prize presentation" loading="lazy"><figcaption>Partners in Progress — Prize presentation</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-running-club.jpg" alt="Partners in Progress — Running club" loading="lazy"><figcaption>Partners in Progress — Running club</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-archery-workshop.jpg" alt="Partners in Progress — Archery workshop" loading="lazy"><figcaption>Partners in Progress — Archery workshop</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-trust-1.jpg" alt="Partners in Progress — Partnerships in the hills" loading="lazy"><figcaption>Partners in Progress — Partnerships in the hills</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-trust-2.jpg" alt="Partners in Progress — Partnerships in the hills" loading="lazy"><figcaption>Partners in Progress — Partnerships in the hills</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-trust-3.jpg" alt="Partners in Progress — Partnerships in the hills" loading="lazy"><figcaption>Partners in Progress — Partnerships in the hills</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-trust-4.jpg" alt="Partners in Progress — Partnerships in the hills" loading="lazy"><figcaption>Partners in Progress — Partnerships in the hills</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-trust-5.jpg" alt="Partners in Progress — Partnerships in the hills" loading="lazy"><figcaption>Partners in Progress — Partnerships in the hills</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-trust-6.jpg" alt="Partners in Progress — Partnerships in the hills" loading="lazy"><figcaption>Partners in Progress — Partnerships in the hills</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-locally-grown-oranges.jpg" alt="Partners in Progress — Locally grown oranges, Tamenglong" loading="lazy"><figcaption>Partners in Progress — Locally grown oranges, Tamenglong</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-market-shed-kaikao.jpg" alt="Partners in Progress — Market shed, Kaikao village" loading="lazy"><figcaption>Partners in Progress — Market shed, Kaikao village</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-hands-on-learning.jpg" alt="Partners in Progress — Hands-on learning" loading="lazy"><figcaption>Partners in Progress — Hands-on learning</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-drone-camera-training.jpg" alt="Partners in Progress — Drone and camera training" loading="lazy"><figcaption>Partners in Progress — Drone and camera training</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-technology-training.jpg" alt="Partners in Progress — Technology training" loading="lazy"><figcaption>Partners in Progress — Technology training</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-medical-camp-noney.jpg" alt="Partners in Progress — Medical camp, Noney" loading="lazy"><figcaption>Partners in Progress — Medical camp, Noney</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-health-check-up.jpg" alt="Partners in Progress — Health check-up" loading="lazy"><figcaption>Partners in Progress — Health check-up</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-wheelchairs.jpg" alt="Partners in Progress — Wheelchairs for persons with disabilities" loading="lazy"><figcaption>Partners in Progress — Wheelchairs for persons with disabilities</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-blood-donation.jpg" alt="Partners in Progress — Blood donation, Tamenglong" loading="lazy"><figcaption>Partners in Progress — Blood donation, Tamenglong</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-fire-safety-drill.jpg" alt="Partners in Progress — Fire safety drill" loading="lazy"><figcaption>Partners in Progress — Fire safety drill</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-yoga-session.jpg" alt="Partners in Progress — Yoga session, Tamenglong" loading="lazy"><figcaption>Partners in Progress — Yoga session, Tamenglong</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-paddy-fields.jpg" alt="Partners in Progress — In the paddy fields" loading="lazy"><figcaption>Partners in Progress — In the paddy fields</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-tree-plantation-noney.jpg" alt="Partners in Progress — Tree plantation, Noney" loading="lazy"><figcaption>Partners in Progress — Tree plantation, Noney</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-young-hands-saplings.jpg" alt="Partners in Progress — Young hands, new saplings" loading="lazy"><figcaption>Partners in Progress — Young hands, new saplings</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-flag-on-summit.jpg" alt="Partners in Progress — Flag on the summit" loading="lazy"><figcaption>Partners in Progress — Flag on the summit</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-childrens-day.jpg" alt="Partners in Progress — Children&#x27;s Day, Tamenglong" loading="lazy"><figcaption>Partners in Progress — Children&#x27;s Day, Tamenglong</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-independence-day.jpg" alt="Partners in Progress — Independence Day, Tamenglong" loading="lazy"><figcaption>Partners in Progress — Independence Day, Tamenglong</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-young-artists.jpg" alt="Partners in Progress — Young artists" loading="lazy"><figcaption>Partners in Progress — Young artists</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-school-visit.jpg" alt="Partners in Progress — School visit" loading="lazy"><figcaption>Partners in Progress — School visit</figcaption></figure>
+      <figure data-cat="partners"><img src="images/pip-rooted-in-the-hills.jpg" alt="Partners in Progress — Rooted in the hills. United by the Tricolour." loading="lazy"><figcaption>Partners in Progress — Rooted in the hills. United by the Tricolour.</figcaption></figure>
 
     </div>
   </div>
@@ -93,8 +328,8 @@
         <p style="font-size:.9rem; max-width:280px;">An interactive guide to Tamenglong, Senapati and Noney — created to promote sustainable tourism in the hills of Manipur.</p>
       </div>
       <div><h5>Explore</h5><ul><li><a href="tamenglong.html">Tamenglong</a></li><li><a href="senapati.html">Senapati</a></li><li><a href="noney.html">Noney</a></li></ul></div>
-      <div><h5>Guide</h5><ul><li><a href="about.html">Foreword</a></li><li><a href="beyond-the-hills.html">Beyond the Hills</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="plan-your-visit.html">Plan Your Visit</a></li></ul></div>
-      <div><h5>Note</h5><ul><li>Network is limited — Jio &amp; Airtel work best.</li><li>Carry cash; ATMs are limited.</li></ul></div>
+      <div><h5>Guide</h5><ul><li><a href="about.html">Foreword</a></li><li><a href="beyond-the-hills.html">Beyond the Hills</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="plan-your-visit.html">Plan Your Visit</a></li><li><a href="downloads/JOURNEY_Through_Manipurs_Hidden_Paradise.pdf" download>Download the Magazine (PDF)</a></li></ul></div>
+      <div><h5>Note</h5><ul><li>Network is limited — Jio &amp; Airtel work best.</li><li>Carry cash; ATMs are limited.</li><li>Visitors from outside Manipur need an Inner Line Permit (ILP).</li></ul></div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Hill Districts Tourism Guide · Manipur</span>
